@@ -238,6 +238,8 @@
       <field type="float" name="y">Normalized center Y coordinate.</field>
       <field type="float" name="w">Normalized width.</field>
       <field type="float" name="h">Normalized height.</field>
+      <field type="uint8_t[2]" name="camera_data">camera data info (camera_id, stream_id).</field>
+ 
     </message>
   </messages>
 </mavlink>
