@@ -238,8 +238,6 @@
       <field type="float" name="y">Normalized center Y coordinate.</field>
       <field type="float" name="w">Normalized width.</field>
       <field type="float" name="h">Normalized height.</field>
-      <field type="uint8_t[2]" name="camera_data">camera data info (camera_id, stream_id).</field>
- 
     </message>
     <message id="62954" name="F4_CAM_CALIBR">
       <description>Camera calibration</description>
@@ -248,6 +246,7 @@
       <field type="int8_t[50]" name="distortion_model">Distortion camera model</field>
       <field type="double[4]" name="K">intrinsic camera matrix K</field>
       <field type="double[6]" name="D">intrinsic camera matrix D</field>
+      <field type="uint8_t[2]" name="camera_data">camera data info (camera_id, stream_id).</field>
     </message>
   </messages>
 </mavlink>
